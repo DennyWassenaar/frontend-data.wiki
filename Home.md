@@ -1,0 +1,1 @@
+Mogguh, welkom op de wiki van het vak Front-end Data.
