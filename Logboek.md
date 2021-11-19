@@ -2,53 +2,53 @@
 
 ## Dinsdag
 
-Last minute ingestroomd in dit vak<br>
-College
-Ontmoeting support groepje
-Inlezen opdracht
-Github instellen
-Visual studio code updaten en instellen
+* Last minute ingestroomd in dit vak
+* College
+* Ontmoeting support groepje
+* Inlezen opdracht
+* Github instellen
+* Visual studio code updaten en instellen
 
 ## Woensdag
 
-College
-Onderzoek doen naar D3js
-Github verkennen
-Oefenen met D3js voorbeelden
+* College
+* Onderzoek doen naar D3js
+* Github verkennen
+* Oefenen met D3js voorbeelden
 
 
 ## Donderdag
 
-College
-Oefenen met D3js voorbeelden
+* College
+* Oefenen met D3js voorbeelden
 
 
 ## Vrijdag
 
-Ziek :'(
+* Ziek :'(
 
 
 # Week 2
 
 ## Maandag
 
-Ziek :'(
+* Ziek :'(
 
 ## Dinsdag
 
-Oefenen met D3js voorbeelden
-Onderwerp & dataset gekozen
-Werken aan eindopdracht
+* Oefenen met D3js voorbeelden
+* Onderwerp & dataset gekozen
+* Werken aan eindopdracht
 
 ## Woensdag
 
-College
-Werken aan eindopdracht
+* College
+* Werken aan eindopdracht
 
 
 ## Donderdag
 
-College
-Werken aan eindopdracht
+* College
+* Werken aan eindopdracht
 
 
