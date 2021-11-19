@@ -2,7 +2,7 @@
 
 ## Dinsdag
 
-Last minute ingestroomd in dit vak
+Last minute ingestroomd in dit vak<br>
 College
 Ontmoeting support groepje
 Inlezen opdracht
